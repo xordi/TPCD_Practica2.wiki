@@ -1,5 +1,5 @@
 # Descripció
-Aquesta es la segona pràctica de l'assignatura _Tipologia i cicle de vida de les dades_. En ella s'apliquen tècniques de de neteja i anàlisi de dades sobre el _dataset_ generat a la primera pràctica de l'assignatura.
+Aquesta es la segona pràctica de l'assignatura _Tipologia i cicle de vida de les dades_. En ella s'apliquen tècniques de neteja i anàlisi de dades sobre el _dataset_ generat a la primera pràctica de l'assignatura.
 # Membres de l'equip
 * Pol Bieto Luengo (Usuari Github: staskbieto)
 * Jordi Miquel Oliver Buades (Usuari Github: xordi)
